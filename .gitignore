@@ -1,0 +1,38 @@
+# ===== Safety net: never commit large training artifacts =====
+# checkpoints / model weights
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.h5
+*.pkl
+
+# training outputs / logs
+logs/
+results/
+wandb/
+*.log
+events.out.tfevents.*
+metrics.jsonl
+scores.jsonl
+replay/
+eval_replay/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# env / editor
+.venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+
+# the separately-installed env package (clone it, don't vendor it)
+safety-gymnasium/
